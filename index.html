@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Farmers Presentation (PPTX Generator)</title>
+    <meta name="description" content="Generate and download a professional PowerPoint about Farmers." />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Farmers: The Backbone of Food Systems</h1>
+        <p class="subtitle">Click below to generate a complete PPTX you can present anywhere.</p>
+        <div class="cta-row">
+          <button id="downloadPptx" class="btn btn-primary">Download PPTX</button>
+          <a class="btn btn-secondary" href="#outline">View Outline</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="outline" class="card">
+        <h2>Presentation Outline</h2>
+        <ol class="outline">
+          <li>Title</li>
+          <li>Who Are Farmers?</li>
+          <li>Why Farmers Matter</li>
+          <li>Crop Production Overview</li>
+          <li>Types of Farming</li>
+          <li>Key Challenges</li>
+          <li>Technology in Farming</li>
+          <li>Sustainable Practices</li>
+          <li>Case Studies</li>
+          <li>Policies and Support</li>
+          <li>Global Impact & Food Security</li>
+          <li>The Future of Farming</li>
+          <li>Conclusion</li>
+          <li>References</li>
+        </ol>
+      </section>
+
+      <section class="card info">
+        <h3>How it works</h3>
+        <p>
+          This page uses a client-side library to assemble a PowerPoint file directly in your browser.
+          No data leaves your device. Click <strong>Download PPTX</strong> to get the slides.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>? <span id="year"></span> Farmers Presentation Generator</small>
+      </div>
+    </footer>
+
+    <!-- PptxGenJS UMD build from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js" integrity="sha384-Zo1n/8JQ1hM9Vq0Sx2oJjF3GxCwI3pQ8fM3T0rQyF3PH1rTQv3qQ6pPXxv2z0i0j" crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
